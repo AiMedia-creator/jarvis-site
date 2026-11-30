@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datenschutzerklärung – Jarvis</title>
+  <meta name="description" content="Welche Daten diese Website und die Anwendung Jarvis verarbeiten, wo sie gespeichert werden, was mit Google-Nutzerdaten geschieht und welche Dienste Daten erhalten können.">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="rahmen">
+      <a class="wortmarke" href="index.html">Jarvis</a>
+      <nav aria-label="Rechtliches">
+        <ul>
+          <li><a href="datenschutz.html" aria-current="page">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="rahmen">
+      <h1>Datenschutzerklärung</h1>
+      <p class="stand">Stand: 30.11.2026</p>
+      <p class="vorspann">Diese Erklärung behandelt zwei Dinge getrennt: diese Website und die Anwendung Jarvis, die auf Ihrem eigenen Rechner läuft. Der Abschnitt „Google-Nutzerdaten“ beschreibt, was mit Daten aus Ihrem Google-Konto geschieht.</p>
+
+      <nav aria-label="Inhalt dieser Seite">
+        <ol>
+          <li><a href="#verantwortlicher">Verantwortlicher</a></li>
+          <li><a href="#website">Diese Website</a></li>
+          <li><a href="#anwendung">Die Anwendung Jarvis: Daten und Speicherort</a></li>
+          <li><a href="#google-nutzerdaten">Google-Nutzerdaten</a></li>
+          <li><a href="#empfaenger">Weitere Empfänger und Dienste</a></li>
+          <li><a href="#speicherdauer">Speicherdauer und Löschung</a></li>
+          <li><a href="#rechtsgrundlagen">Rechtsgrundlagen</a></li>
+          <li><a href="#rechte">Ihre Rechte</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="verantwortlicher">1. Verantwortlicher</h2>
+      <dl>
+        <dt>Unternehmen</dt>
+        <dd>Sadek Bilişim Danışmanlık Limited Şirketi</dd>
+        <dt>Anschrift</dt>
+        <dd>Beyaz Kösk Sk. 36<br>34680 Güzeltepe/Üsküdar<br>İstanbul, Türkei</dd>
+        <dt>Ansprechpartner</dt>
+        <dd>Omar Sadek</dd>
+        <dt>E-Mail</dt>
+        <dd><a href="mailto:omar.sadek@sniperclose.de">omar.sadek@sniperclose.de</a></dd>
+      </dl>
+      <p>Ein Datenschutzbeauftragter ist nicht benannt.</p>
+
+      <h2 id="website">2. Diese Website</h2>
+      <p>Diese Website besteht aus drei statischen Seiten. Sie setzt keine Cookies, lädt keine Schriften, Skripte oder Bilder von Dritten, enthält keine Analyse- oder Werbedienste und keine Formulare.</p>
+      <p>Beim Aufruf verarbeitet der Hosting-Anbieter technisch notwendige Daten in Server-Protokollen: Ihre IP-Adresse, Datum und Uhrzeit des Abrufs, die aufgerufene Seite sowie die Angaben, die Ihr Browser dabei üblicherweise mitsendet (etwa Browsertyp und die zuvor besuchte Seite). Das dient der Auslieferung der Seite und der Abwehr von Missbrauch.</p>
+      <dl>
+        <dt>Hosting-Anbieter</dt>
+        <dd>GitHub Pages, ein Dienst der GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Dabei werden Daten in die USA übertragen.</dd>
+        <dt>Speicherdauer der Protokolle</dt>
+        <dd>GitHub nennt dafür keine feste Frist. Der Betreiber dieser Website hat keinen Zugriff auf diese Protokolle.</dd>
+      </dl>
+
+      <h2 id="anwendung">3. Die Anwendung Jarvis: Daten und Speicherort</h2>
+      <p>Jarvis wird auf Ihrem eigenen Rechner installiert und läuft dort. In der Voreinstellung ist die Oberfläche nur von diesem Rechner aus erreichbar; wer die Einstellung <code>JARVIS_BIND</code> ändert, kann sie in seinem Netzwerk erreichbar machen. Der Betreiber dieser Website betreibt keinen Server, an den Jarvis Ihre Daten sendet, und hat keinen Zugriff auf Ihre Installation.</p>
+      <p>Jarvis legt seine Daten im Ordner <code>~/.jarvis</code> in Ihrem Benutzerverzeichnis ab (Zugriff nur für Ihr Benutzerkonto). Einstellungen und Zugangsschlüssel zu Diensten, die Sie selbst einrichten, stehen in der Datei <code>~/.jarvis.json</code> oder in Umgebungsvariablen. Im Einzelnen:</p>
+      <dl>
+        <dt>Gedächtnis und Gesprächsverlauf (<code>memory.sqlite3</code>)</dt>
+        <dd>Notizen, die Sie Jarvis merken lassen, sowie der Wortlaut Ihrer Fragen und der Antworten von Jarvis. In derselben Datenbank stehen die letzten Aufträge und Freigaben (jeweils höchstens 500): bei Aufträgen das Ergebnis mit bis zu 4.000 Zeichen, bei Freigaben die vollständige Vorlage, also zum Beispiel Empfänger, Betreff und Text einer vorbereiteten Mail. Außerdem stehen dort, falls Sie die CRM-Funktion nutzen, Ihre dort gepflegten Kontakte und Anrufnotizen. Die Datenbank ist nicht verschlüsselt.</dd>
+        <dt>Google-Verbindung (<code>google_token.json</code>, <code>google_client.json</code>)</dt>
+        <dd>Der Zugangsschlüssel, den Google nach Ihrer Zustimmung ausstellt, und die Kennung der Anwendung. Der Zugangsschlüssel wird nur gegenüber Google verwendet.</dd>
+        <dt>Protokoll der Werkzeugaufrufe (<code>audit.jsonl</code>)</dt>
+        <dd>Für jeden Arbeitsschritt: Zeitpunkt, Name des Werkzeugs, gekürzte Eingaben (höchstens 200 Zeichen je Feld), ob eine Freigabe vorlag, und ein gekürzter Auszug des Ergebnisses (höchstens 300 Zeichen). Ein solcher Auszug kann zum Beispiel den Anfang einer gelesenen Mail enthalten.</dd>
+        <dt>Ereignis- und Leistungsprotokolle (<code>events.jsonl</code>, <code>telemetry.jsonl</code>)</dt>
+        <dd>Nur Metadaten wie Zeiten, Modellname, Werkzeugname und Status, keine Inhalte. Das Ereignisprotokoll beginnt ab 5 MB eine neue Datei und behält eine Vorgängerdatei. Diese Dateien bleiben auf Ihrem Rechner und werden nicht übertragen.</dd>
+        <dt>Protokoll ausgeführter Aktionen (<code>aktionen.jsonl</code>, <code>drive_aenderungen.jsonl</code>)</dt>
+        <dd>Ein Prüfwert je freigegebener Aktion, damit nichts doppelt ausgeführt wird, sowie die in Google Drive vorgenommenen Verschiebungen und Umbenennungen.</dd>
+        <dt>Profil (<code>profil.md</code>)</dt>
+        <dd>Angaben über Sie, die Sie Jarvis als Hintergrund geben. Das Profil ist Teil jeder Anfrage an das Sprachmodell (siehe Abschnitt 4).</dd>
+        <dt>Arbeitsnotizen (<code>memories/</code>)</dt>
+        <dd>Notizdateien, die das Sprachmodell über sein Datei-Werkzeug selbst anlegt.</dd>
+        <dt>Exporte (<code>exports/</code>)</dt>
+        <dd>Kopien des Gedächtnisses als Datei, wenn Sie einen Export auslösen.</dd>
+        <dt>Erzeugte Dateien (<code>ausgaben/</code>)</dt>
+        <dd>Dateien, die über Cloud-Skills erstellt wurden, falls Sie diese Funktion einschalten.</dd>
+        <dt>Telegram-Sitzung (<code>telegram.session</code>)</dt>
+        <dd>Die Anmeldung bei Telegram, falls Sie Telegram verbinden. Wer diese Datei besitzt, hat Zugriff auf das Telegram-Konto.</dd>
+        <dt>Aktivierung per Klatschen (<code>aktivierung.json</code>)</dt>
+        <dd>Einstellungen dieser Funktion (Auslöser, Schwellen, Mikrofon). Sie ist ausgeschaltet, bis Sie sie einschalten.</dd>
+      </dl>
+
+      <h2 id="google-nutzerdaten">4. Google-Nutzerdaten</h2>
+      <p>Jarvis verbindet sich mit Ihrem Google-Konto, wenn Sie das einrichten und auf der Zustimmungsseite von Google bestätigen. Die Anmeldung findet bei Google statt; Jarvis erfährt Ihr Passwort nicht.</p>
+
+      <h3>Angefragte Berechtigungen</h3>
+      <dl>
+        <dt>Gmail (<code>gmail.modify</code>)</dt>
+        <dd>Zugriff auf: Ihre E-Mails samt Absender, Empfänger, Betreff und Text. Jarvis sucht Mails, liest einzelne Mails (lange Mails gekürzt), legt Entwürfe an, archiviert Mails und sendet Mails. Senden geschieht nur nach Ihrer Freigabe. Endgültiges Löschen ist mit dieser Berechtigung nicht möglich.</dd>
+        <dt>Kalender (<code>calendar</code>)</dt>
+        <dd>Zugriff auf: Ihre Termine. Jarvis listet Termine und legt neue an. Anlegen geschieht nur nach Ihrer Freigabe.</dd>
+        <dt>Drive, lesend (<code>drive.readonly</code>)</dt>
+        <dd>Zugriff auf: Namen und Inhalte Ihrer Dateien in Google Drive. Jarvis sucht Dateien nach Name oder Inhalt und liest Dokumente, Tabellen, Präsentationen und Textdateien.</dd>
+        <dt>Drive, eigene Dateien (<code>drive.file</code>)</dt>
+        <dd>Zugriff auf: Dateien, die Jarvis selbst angelegt hat. Jarvis erstellt damit neue Dokumente und Tabellen.</dd>
+        <dt>Aufgaben (<code>tasks</code>)</dt>
+        <dd>Zugriff auf: Ihre Aufgabenliste. Jarvis zeigt offene Aufgaben, fügt Aufgaben hinzu und markiert sie als erledigt.</dd>
+        <dt>Kontakte, lesend (<code>contacts.readonly</code>)</dt>
+        <dd>Zugriff auf: Namen, E-Mail-Adressen und Telefonnummern Ihrer Kontakte. Jarvis schlägt einen Kontakt nach Namen nach.</dd>
+        <dt>Drive, vollständig (<code>drive</code>) – zusätzlich, abwählbar</dt>
+        <dd>Wird nur für das Aufräumen von Drive gebraucht: Ordner anlegen, Dateien verschieben und umbenennen, jeweils nur nach Ihrer Freigabe eines angezeigten Plans. Ohne diese Berechtigung funktionieren alle anderen Funktionen weiter.</dd>
+        <dt>Tabellen (<code>spreadsheets</code>) – zusätzlich, abwählbar</dt>
+        <dd>Wird nur gebraucht, um bestehende Tabellen zu bearbeiten, die Jarvis nicht selbst angelegt hat, jeweils nur nach Ihrer Freigabe.</dd>
+      </dl>
+
+      <p>„Freigabe“ bedeutet: Jarvis zeigt Ihnen zuerst eine Vorlage mit Empfänger, Inhalt und Ziel. Ausgeführt wird sie, wenn Sie auf „Senden“ klicken oder in einer späteren Nachricht mit Ja antworten. Ob Ihre Antwort ein Ja war, beurteilt das Sprachmodell; technisch erzwungen ist, dass die Zustimmung nicht in derselben Nachricht wie die Vorlage erfolgen kann. Mit der Einstellung <code>freigabe_nur_klick</code> gilt ausschließlich der Klick.</p>
+
+      <h3>Wo Google-Daten gespeichert werden und wie lange</h3>
+      <p>Jarvis legt keine Kopie Ihres Postfachs, Kalenders oder Ihrer Dateien an. Inhalte werden bei Bedarf von Google abgerufen. Auf Ihrem Rechner verbleiben danach:</p>
+      <ul>
+        <li>im Gesprächsverlauf Ihre Frage und die Antwort von Jarvis, die Google-Inhalte wiedergeben kann (zum Beispiel die Zusammenfassung einer Mail), bis Sie den Eintrag löschen;</li>
+        <li>in der Auftragsliste, in den Freigaben und im Protokoll der Werkzeugaufrufe die in Abschnitt 3 beschriebenen Auszüge und Vorlagen; Aufträge und Freigaben behalten jeweils die letzten 500 Einträge, das Protokoll wird nicht automatisch gelöscht;</li>
+        <li>im Arbeitsspeicher ein Zwischenspeicher: Ergebnisse einer Mail-Suche gelten 30 Sekunden, Terminlisten 60 Sekunden als aktuell. Abgelaufene Einträge werden nicht sofort entfernt; sie bleiben im Arbeitsspeicher, bis sie von neueren verdrängt werden oder Jarvis beendet wird;</li>
+        <li>der Zugangsschlüssel in <code>google_token.json</code>, bis Sie die Verbindung beenden oder die Datei löschen.</li>
+      </ul>
+
+      <h3>Weitergabe an Sprachmodelle</h3>
+      <p>Damit Jarvis eine Frage beantworten kann, wird das, was er dafür bei Google gelesen hat (zum Beispiel der Text einer Mail, Termine, der Inhalt einer Datei oder ein Kontakt), zusammen mit dem Gespräch an das Sprachmodell gesendet, das Sie eingestellt haben. Das geschieht nicht nur auf eine Frage hin: Das Coach-Briefing ist voreingestellt und liest werktags ab 07:30 Uhr von sich aus Ihre Termine und offenen Aufgaben, um Vorschläge für den Tag zu machen. Sie schalten es mit <code>coach_aktiv</code> auf „false“ in <code>~/.jarvis.json</code> ab. Weitere zeitgesteuerte Abläufe (etwa ungelesene Mails sichten) sind ausgeschaltet, bis Sie sie einschalten. Zu jeder Anfrage gehört außerdem Ihr Profil aus <code>profil.md</code>.</p>
+      <p>Zur Wahl stehen:</p>
+      <dl>
+        <dt>Anthropic (Claude) – Voreinstellung</dt>
+        <dd>Die Inhalte gehen an die Programmierschnittstelle von Anthropic. Auch die Websuche läuft in diesem Fall bei Anthropic.</dd>
+        <dt>Moonshot (Kimi)</dt>
+        <dd>Die Inhalte gehen an die Programmierschnittstelle von Moonshot, wenn Sie dieses Modell wählen.</dd>
+        <dt>Ollama (lokales Modell)</dt>
+        <dd>Das Modell läuft auf Ihrem Rechner. Das Gespräch und die gelesenen Google-Inhalte verlassen den Rechner für die Antwort nicht; die folgenden Ausnahmen gelten trotzdem.</dd>
+      </dl>
+      <div class="hinweis">
+        <p>Auch mit lokalem Modell gibt es Fälle, in denen Inhalte den Rechner verlassen können:</p>
+        <ul>
+          <li>Sprachausgabe: Der Text, den Jarvis vorliest, geht an ElevenLabs, wenn Sie dort einen Schlüssel hinterlegt haben, sonst an den Online-Sprachdienst von Microsoft (Edge-Stimmen). Bei reiner Textnutzung entfällt das.</li>
+          <li>Echtzeit-Sprachmodus von ElevenLabs: Wenn Sie ihn einschalten, laufen das Gespräch, Ihr Profil und die Ergebnisse der Werkzeuge über die Server von ElevenLabs; das Sprachmodell (Claude) wird dann von ElevenLabs aufgerufen.</li>
+          <li>Reinreden: Sprechen Sie, während Jarvis vorliest, prüft ein kleines Modell von Anthropic, ob Sie Jarvis meinen. Dafür gehen das Gehörte und die letzten 400 Zeichen dessen, was Jarvis gerade sagt, an Anthropic, auch wenn Sie ein lokales Modell gewählt haben. Ist TypeSafe eingerichtet, übernimmt stattdessen der Sprach-Türsteher.</li>
+          <li>Tiefenrecherche und Strategie-Beratung laufen immer über Anthropic und erhalten die Angaben, die Jarvis ihnen für die jeweilige Aufgabe übergibt. Dasselbe gilt für die Datei-Erstellung über Cloud-Skills, die standardmäßig ausgeschaltet ist.</li>
+          <li>Sprach-Türsteher und Jev (TypeSafe), nur wenn Sie dort einen Schlüssel hinterlegt haben: siehe Abschnitt 5.</li>
+        </ul>
+      </div>
+      <p>Gespeicherte Notizen aus dem Gedächtnis werden passend zur Frage mitgesendet. Mit der Einstellung <code>erinnerungen_an_cloud</code> auf „aus“ gehen sie nicht an Modelle im Internet.</p>
+      <p>Die genannten Anbieter erhalten die Inhalte unter dem Zugangsschlüssel, den Sie selbst bei ihnen eingerichtet haben, und verarbeiten sie nach ihren eigenen Bedingungen. Anbieter können ihren Sitz außerhalb der Europäischen Union haben.</p>
+
+      <h3>Zweckbindung</h3>
+      <p>Google-Nutzerdaten werden ausschließlich verwendet, um die auf dieser Website beschriebenen, für Sie sichtbaren Funktionen bereitzustellen. Sie werden nicht verkauft, nicht für Werbung verwendet und vom Betreiber nicht zum Entwickeln oder Trainieren allgemeiner KI- oder Machine-Learning-Modelle genutzt. Der Betreiber hat keinen Zugriff auf diese Daten.</p>
+      <p>Die Verwendung und Weitergabe von Informationen, die Jarvis über Google-APIs erhält, erfolgt in Übereinstimmung mit der <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+
+      <h2 id="empfaenger">5. Weitere Empfänger und Dienste</h2>
+      <p>Jarvis kann die folgenden Dienste ansprechen. „Optional“ bedeutet: nur, wenn Sie den Dienst selbst mit einem eigenen Schlüssel oder einer Einstellung einrichten.</p>
+      <dl>
+        <dt>Google</dt>
+        <dd>Abruf und Änderung der Daten in Ihrem Google-Konto wie in Abschnitt 4 beschrieben. Nur nach Ihrer Verbindung.</dd>
+        <dt>Anthropic, Moonshot</dt>
+        <dd>Sprachmodell für die Antworten, siehe Abschnitt 4. Anthropic ist voreingestellt, Moonshot optional. Anthropic erhält außerdem die Prüfung beim Reinreden (siehe Abschnitt 4).</dd>
+        <dt>ElevenLabs – optional</dt>
+        <dd>Sprachausgabe und, wenn eingeschaltet, der Echtzeit-Sprachmodus.</dd>
+        <dt>Microsoft (Edge-Stimmen)</dt>
+        <dd>Sprachausgabe, wenn ElevenLabs nicht eingerichtet oder nicht erreichbar ist. Übertragen wird der vorzulesende Text.</dd>
+        <dt>TypeSafe (Jev) – optional, ohne Schlüssel aus</dt>
+        <dd>Sprach-Türsteher: prüft, ob eine gesprochene Äußerung an Jarvis gerichtet ist. Gesendet werden die erkannte Äußerung und der zuletzt von Jarvis gesprochene Satz (gekürzt auf 240 Zeichen); dieser Satz kann Inhalte aus Ihrem Google-Konto wiedergeben, wenn Jarvis gerade daraus vorliest. Daneben gibt es ein gesondert einzuschaltendes Prüfwerkzeug, das Jarvis laut seiner Anweisung nur auf Ihren Wunsch nutzt; technisch erzwungen ist das nicht. Es sendet den zu prüfenden Text mit bis zu 12.000 Zeichen.</dd>
+        <dt>HubSpot – optional</dt>
+        <dd>CRM: Kontakte, Geschäfte und Notizen lesen; Notizen, Aufgaben und das Protokollieren einer Mail nur nach Ihrer Freigabe. Beim Protokollieren geht der Inhalt der betreffenden Mail an HubSpot.</dd>
+        <dt>Kartendienste (Mapbox – optional; Esri/ArcGIS, OpenFreeMap, OpenStreetMap Nominatim)</dt>
+        <dd>Kartenansicht in der Oberfläche und Ortssuche. Übertragen werden Ihre IP-Adresse, der angezeigte Kartenausschnitt und gesuchte Ortsnamen.</dd>
+        <dt>Nachrichten, Wetter und Websuche</dt>
+        <dd>Öffentliche Nachrichtenquellen, Open-Meteo, Hacker News, GitHub und die Webseiten, die Jarvis auf Ihre Bitte liest. Übertragen werden Ihre IP-Adresse und die Anfrage.</dd>
+        <dt>YouTube (Live-Kameras)</dt>
+        <dd>Fragen Sie nach einer Live-Kamera für einen Ort, sendet Jarvis in der Voreinstellung den Ortsnamen als Suchanfrage an youtube.com, auch ohne eigenen Schlüssel. Abschalten: <code>kamera_suche</code> auf „aus“. Gezeigte Kameras werden als YouTube-Video in die Oberfläche eingebettet.</dd>
+        <dt>GitHub</dt>
+        <dd>Wenn Sie Skills importieren oder ein GitHub-Projekt als Quelle angeben, ruft Jarvis die Inhalte bei github.com ab.</dd>
+        <dt>Telegram, Alpha Vantage, Windy, n8n, MCP-Server, gbrain – optional</dt>
+        <dd>Nur nach eigener Einrichtung: öffentliche Telegram-Kanäle lesen, Kursdaten, weitere öffentliche Live-Kameras, eigene Automatisierungen und selbst angebundene Werkzeuge.</dd>
+        <dt>Lokale Programme über die MCP-Schnittstelle – optional</dt>
+        <dd>Verbinden Sie ein Programm auf Ihrem Rechner (zum Beispiel Claude Code) mit Jarvis, kann es Einträge aus Gedächtnis, Anrufen, Inhalten und Aufträgen lesen und Erinnerungen anlegen. Was dieses Programm mit den Daten tut, richtet sich nach dessen eigenen Bedingungen.</dd>
+        <dt>Externe Spracherkennung – optional</dt>
+        <dd>In der Voreinstellung läuft die Spracherkennung auf Ihrem Rechner. Tragen Sie unter <code>JARVIS_STT_URL</code> einen Dienst außerhalb Ihres Rechners ein, geht die Tonaufnahme dorthin.</dd>
+        <dt>Aktivierung per Klatschen – optional, standardmäßig aus</dt>
+        <dd>Beim Einschalten lädt Jarvis ein Geräusch-Erkennungsmodell von storage.googleapis.com und eine Klassenliste von raw.githubusercontent.com. Die Erkennung läuft danach auf Ihrem Rechner.</dd>
+        <dt>jsDelivr (cdn.jsdelivr.net)</dt>
+        <dd>Im Echtzeit-Sprachmodus von ElevenLabs kann der Browser je nach Gerät einen Audio-Baustein von diesem Dienst nachladen. Übertragen wird dabei Ihre IP-Adresse.</dd>
+        <dt>Browser-Agent – optional, standardmäßig aus</dt>
+        <dd>Steuert einen abgeschotteten Browser für Recherchen; nutzt dafür ein Modell von Anthropic.</dd>
+      </dl>
+      <p>Bei der ersten Nutzung der Spracherkennung lädt Jarvis das Erkennungsmodell einmalig je Modellgröße von Hugging Face. Die Erkennung selbst läuft danach auf Ihrem Rechner.</p>
+
+      <h2 id="speicherdauer">6. Speicherdauer und Löschung</h2>
+      <p>Die Daten der Anwendung bleiben auf Ihrem Rechner, bis Sie sie löschen. Eine automatische Löschung gibt es nur dort, wo es in Abschnitt 3 und 4 genannt ist.</p>
+      <ul>
+        <li>Einzelne Notizen und Einträge des Gesprächsverlaufs löschen Sie in der Gedächtnis-Ansicht der Oberfläche oder indem Sie Jarvis bitten, eine bestimmte Notiz zu vergessen. Das Löschen einer Notiz entfernt nicht automatisch frühere Gesprächseinträge, in denen sie vorkam.</li>
+        <li>Die Google-Verbindung beenden Sie in Ihrem Google-Konto unter <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>. Zusätzlich können Sie die Datei <code>~/.jarvis/google_token.json</code> löschen.</li>
+        <li>Alles auf einmal entfernen Sie, indem Sie den Ordner <code>~/.jarvis</code> und die Datei <code>~/.jarvis.json</code> löschen.</li>
+        <li>Für Daten, die an einen der genannten Dienste übertragen wurden, gelten dessen Speicherfristen. Auskunft und Löschung verlangen Sie dort.</li>
+      </ul>
+
+      <h2 id="rechtsgrundlagen">7. Rechtsgrundlagen</h2>
+      <ul>
+        <li>Server-Protokolle dieser Website: berechtigtes Interesse am sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO).</li>
+        <li>Verbindung mit Ihrem Google-Konto und mit weiteren Diensten, die Sie einrichten: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die Sie jederzeit mit Wirkung für die Zukunft widerrufen können.</li>
+        <li>Bereitstellung der Funktionen, die Sie nutzen: soweit einschlägig die Erfüllung der Nutzungsvereinbarung (Art. 6 Abs. 1 lit. b DSGVO).</li>
+      </ul>
+
+      <h2 id="rechte">8. Ihre Rechte</h2>
+      <p>Soweit der Betreiber personenbezogene Daten über Sie verarbeitet, haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Sie können einer Verarbeitung widersprechen, die auf berechtigtem Interesse beruht. Eine erteilte Einwilligung können Sie jederzeit widerrufen. Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel an Ihrem Wohnort.</p>
+      <p>Wenden Sie sich dafür an die oben genannte Kontaktadresse. Die Daten der Anwendung liegen auf Ihrem eigenen Rechner; dort können Sie sie selbst einsehen, ändern und löschen.</p>
+    </div>
+  </main>
+
+  <footer class="fuss">
+    <div class="rahmen">
+      <nav aria-label="Fußzeile">
+        <ul>
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="datenschutz.html" aria-current="page">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+      <p>Jarvis, betrieben von Sadek Bilişim Danışmanlık Limited Şirketi. Diese Website setzt keine Cookies und lädt nichts von Dritten.</p>
+    </div>
+  </footer>
+</body>
+</html>

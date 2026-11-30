@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jarvis – persönlicher Assistent auf dem eigenen Rechner</title>
+  <meta name="description" content="Jarvis ist ein persönlicher Assistent, der auf dem eigenen Rechner läuft. Hier steht, was er tut, wofür er Zugriff auf ein Google-Konto braucht und wie Sie die Kontrolle behalten.">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="kopf">
+    <div class="rahmen">
+      <a class="wortmarke" href="index.html" aria-current="page">Jarvis</a>
+      <nav aria-label="Rechtliches">
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="rahmen">
+      <h1>Jarvis ist ein persönlicher Assistent, der auf Ihrem eigenen Rechner läuft.</h1>
+      <p class="vorspann">Sie sprechen oder schreiben mit ihm. Er liest für Sie in Ihrem Postfach, Ihrem Kalender und Ihren Dokumenten nach, bereitet Antworten und Termine vor und führt sie erst aus, wenn Sie zustimmen.</p>
+      <div class="aktionen">
+        <a class="knopf" href="datenschutz.html">Datenschutzerklärung lesen</a>
+        <a href="#google">Wofür der Google-Zugriff gebraucht wird</a>
+      </div>
+
+      <h2 id="funktionen">Was Jarvis macht</h2>
+      <ul>
+        <li>Er beantwortet Fragen im Gespräch, per Stimme oder per Texteingabe.</li>
+        <li>Er sucht und liest E-Mails, schreibt Entwürfe und sendet eine Mail erst nach Ihrer Freigabe.</li>
+        <li>Er zeigt Ihre Termine und legt neue erst nach Ihrer Freigabe an.</li>
+        <li>Er findet und liest Dokumente und Tabellen in Google Drive, legt neue an und führt Ihre Aufgabenliste.</li>
+        <li>Er merkt sich Notizen und den Verlauf Ihrer Gespräche in einer Datenbank auf Ihrem Rechner.</li>
+        <li>Er holt Nachrichten, sucht im Web und liest öffentliche Webseiten.</li>
+        <li>Wer möchte, verbindet zusätzlich ein CRM (HubSpot). Das ist nicht voreingestellt.</li>
+      </ul>
+      <p>Jarvis besteht aus einem Programm auf dem Rechner und einer Oberfläche im Browser, die in der Voreinstellung nur von diesem Rechner aus erreichbar ist. Es gibt kein Benutzerkonto bei uns und keinen Server von uns, der Ihre Daten empfängt.</p>
+
+      <h2 id="google">Wofür Jarvis Google-Zugriff braucht</h2>
+      <p>Bei der Verbindung fragt Google Sie nach den folgenden Berechtigungen. Jede dient genau den genannten Funktionen.</p>
+      <dl>
+        <dt>Gmail</dt>
+        <dd>Mails suchen und lesen, Entwürfe anlegen, Mails archivieren und, nur nach Ihrer Freigabe, in Ihrem Namen senden. Endgültig löschen kann Jarvis Mails nicht.</dd>
+        <dt>Kalender</dt>
+        <dd>Termine anzeigen und, nur nach Ihrer Freigabe, neue Termine anlegen.</dd>
+        <dt>Drive</dt>
+        <dd>Dateien nach Name oder Inhalt finden und Dokumente lesen; neue Dokumente anlegen. Mit einer zusätzlichen, abwählbaren Berechtigung: Dateien nach Ihrer Freigabe verschieben und umbenennen.</dd>
+        <dt>Tabellen</dt>
+        <dd>Tabellen lesen und neue anlegen. Mit einer zusätzlichen, abwählbaren Berechtigung: bestehende Tabellen nach Ihrer Freigabe bearbeiten.</dd>
+        <dt>Aufgaben</dt>
+        <dd>Offene Aufgaben anzeigen, Aufgaben hinzufügen und als erledigt markieren.</dd>
+        <dt>Kontakte</dt>
+        <dd>Einen Kontakt nach Namen nachschlagen, etwa um die richtige Mail-Adresse zu finden. Nur lesend.</dd>
+      </dl>
+
+      <h2 id="inhalte">Was mit den gelesenen Inhalten geschieht</h2>
+      <p>Damit Jarvis antworten kann, gibt er das, was er für Ihre Frage gelesen hat, an das Sprachmodell weiter, das Sie eingestellt haben. Voreingestellt ist ein Modell von Anthropic (Claude), das über das Internet erreicht wird. Wählen Sie stattdessen ein lokales Modell (Ollama), bleibt das Gespräch auf Ihrem Rechner; für Sprachausgabe und einige Zusatzfunktionen gibt es Ausnahmen. Voreingestellt ist außerdem ein Briefing, das werktags morgens von sich aus Ihre Termine und Aufgaben liest; es lässt sich abschalten. Welche Dienste in welchem Fall Daten erhalten, steht vollständig in der <a href="datenschutz.html#google-nutzerdaten">Datenschutzerklärung</a>.</p>
+      <p>Die Inhalte werden nicht verkauft, nicht für Werbung verwendet und von uns nicht zum Training von KI-Modellen genutzt.</p>
+
+      <h2 id="kontrolle">Kontrolle</h2>
+      <ul>
+        <li>Jarvis läuft auf Ihrem eigenen Rechner. Seine Daten liegen dort in einem Ordner, den Sie jederzeit löschen können.</li>
+        <li>Mails senden, Termine anlegen, Tabellen bearbeiten und Dateien in Drive umsortieren: Das geschieht nur, nachdem Sie die angezeigte Vorlage freigegeben haben, per Klick oder mit einem Ja in einer späteren Nachricht. Wer es strenger möchte, lässt nur den Klick gelten.</li>
+        <li>Die Verbindung zu Google können Sie jederzeit in Ihrem Google-Konto beenden: <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="fuss">
+    <div class="rahmen">
+      <nav aria-label="Fußzeile">
+        <ul>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+        </ul>
+      </nav>
+      <p>Jarvis, betrieben von Sadek Bilişim Danışmanlık Limited Şirketi. Diese Website setzt keine Cookies und lädt nichts von Dritten.</p>
+    </div>
+  </footer>
+</body>
+</html>
